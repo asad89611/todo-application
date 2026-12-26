@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Daily Tasks</h1>
+            <p>Organize your day, one task at a time!</p>
+        </header>
+
+        <main>
+
+            <section class="task-form">
+                <h2>Add New Task</h2>
+
+                <form>
+                    <div class="form-group">
+                        <label for="title">Task Title</label>
+                        <input type="text" id="title"
+                        placeholder="Enter your task">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Due Date</label>
+                        <input type="date" id="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority">
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <button type="button">Add Task</button>
+                </form>
+            </section>
+
+            <section class="task-section">
+                <h2>My Tasks</h2>
+
+                <div class="filters">
+                    <button>All</button>
+                    <button>Active</button>
+                    <button>Completed</button>
+                </div>
+
+                <div class="task-list">
+
+                    <div class="task">
+                        <input type="checkbox">
+                        <span>Complete HTML Assignment</span>
+                        <span class="priority high">High</span>
+                        <span>Jan 28, 2027</span>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </div>
+
+                    <div class="task">
+                        <input type="checkbox">
+                        <span>Learn CSS Basics</span>
+                        <span class="priority medium">Medium</span>
+                        <span>Jan 29, 2027</span>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </div>
+
+                    <div class="task completed">
+                        <input type="checkbox" checked>
+                        <span>Practice Flexbox</span>
+                        <span class="priority low">Low</span>
+                        <span>Jan 30, 2027</span>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </div>
+
+                    <div class="task">
+                        <input type="checkbox">
+                        <span>Read Course Notes</span>
+                        <span class="priority medium">Medium</span>
+                        <span>Jan 31, 2027</span>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </div>
+
+                    <div class="task">
+                        <input type="checkbox">
+                        <span>Submit Homework</span>
+                        <span class="priority high">High</span>
+                        <span>Feb 01, 2027</span>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>My Daily Tasks | Stay Organized!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
