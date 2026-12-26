@@ -194,3 +194,19 @@ footer {
         width: 100%;
     }
 }
+/* Tablet Responsive Design */
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        max-width: 750px;
+        padding: 0 15px;
+    }
+
+    .task {
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
